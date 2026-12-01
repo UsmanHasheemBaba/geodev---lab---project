@@ -1,0 +1,8 @@
+filename,status,original_rows,empty_rows_removed,duplicates_removed,missing_coordinates,invalid_coordinates,valid_points,cleaned_file,output_file,start_time,end_time,processing_seconds,error
+akinyele.csv,SKIPPED,0,0,0,0,0,0,,,2026-12-01T19:30:50+01:00,2026-12-01T19:30:50+01:00,0.002,
+egbeda.csv,SUCCESS,15,0,0,0,0,15,data\cleaned\lga_facilities\egbeda_cleaned.csv,data\processed\lga_points\egbeda.gpkg,2026-12-01T19:30:50+01:00,2026-12-01T19:30:51+01:00,0.743,
+health_facilities copy.csv,FAILED,0,0,0,0,0,0,,,2026-12-01T19:30:51+01:00,2026-12-01T19:30:51+01:00,0.011,Latitude or longitude column not found. Expected columns such as latitude/longitude or lat/lon.
+ibadan_north.csv,SKIPPED,0,0,0,0,0,0,,,2026-12-01T19:30:51+01:00,2026-12-01T19:30:51+01:00,0.002,
+ibadan_north_east.csv,SKIPPED,0,0,0,0,0,0,,,2026-12-01T19:30:51+01:00,2026-12-01T19:30:51+01:00,0.001,
+ibadan_south_west.csv,SKIPPED,0,0,0,0,0,0,,,2026-12-01T19:30:51+01:00,2026-12-01T19:30:51+01:00,0.001,
+ido.csv,SKIPPED,0,0,0,0,0,0,,,2026-12-01T19:30:51+01:00,2026-12-01T19:30:51+01:00,0.001,

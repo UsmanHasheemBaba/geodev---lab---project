@@ -1,0 +1,52 @@
+2026-12-01 19:30:50,814 | INFO | ============================================================
+2026-12-01 19:30:50,815 | INFO | BATCH PROCESSING STARTED
+2026-12-01 19:30:50,815 | INFO | Files discovered: 7
+2026-12-01 19:30:50,816 | INFO | ============================================================
+2026-12-01 19:30:50,816 | INFO | FILE 1 OF 7
+2026-12-01 19:30:50,817 | INFO | STARTING FILE: akinyele.csv
+2026-12-01 19:30:50,817 | WARNING | Skipped akinyele.csv: GeoPackage already exists
+2026-12-01 19:30:50,818 | INFO | FINISHED: akinyele.csv | Status: SKIPPED | Time: 0.002 seconds
+2026-12-01 19:30:50,818 | INFO | FILE 2 OF 7
+2026-12-01 19:30:50,819 | INFO | STARTING FILE: egbeda.csv
+2026-12-01 19:30:50,819 | INFO | Reading CSV: egbeda.csv
+2026-12-01 19:30:50,897 | INFO | Cleaned CSV saved: data\cleaned\lga_facilities\egbeda_cleaned.csv
+2026-12-01 19:30:51,532 | INFO | Created 15 records
+2026-12-01 19:30:51,559 | INFO | GeoPackage created: data\processed\lga_points\egbeda.gpkg
+2026-12-01 19:30:51,560 | INFO | SUCCESS: egbeda.csv | Points: 15
+2026-12-01 19:30:51,561 | INFO | FINISHED: egbeda.csv | Status: SUCCESS | Time: 0.743 seconds
+2026-12-01 19:30:51,562 | INFO | FILE 3 OF 7
+2026-12-01 19:30:51,562 | INFO | STARTING FILE: health_facilities copy.csv
+2026-12-01 19:30:51,562 | INFO | Reading CSV: health_facilities copy.csv
+2026-12-01 19:30:51,569 | ERROR | FAILED: health_facilities copy.csv
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\geodev---lab---project\month-3\week-13\my_batch.py", line 388, in process_one
+    cleaned = clean_csv(csv_path)
+  File "C:\Users\USER\Documents\geodev---lab---project\month-3\week-13\my_batch.py", line 196, in clean_csv
+    df = identify_coordinates(df)
+  File "C:\Users\USER\Documents\geodev---lab---project\month-3\week-13\my_batch.py", line 153, in identify_coordinates
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Latitude or longitude column not found. Expected columns such as latitude/longitude or lat/lon.
+2026-12-01 19:30:51,573 | INFO | FINISHED: health_facilities copy.csv | Status: FAILED | Time: 0.011 seconds
+2026-12-01 19:30:51,574 | INFO | FILE 4 OF 7
+2026-12-01 19:30:51,574 | INFO | STARTING FILE: ibadan_north.csv
+2026-12-01 19:30:51,575 | WARNING | Skipped ibadan_north.csv: GeoPackage already exists
+2026-12-01 19:30:51,576 | INFO | FINISHED: ibadan_north.csv | Status: SKIPPED | Time: 0.002 seconds
+2026-12-01 19:30:51,576 | INFO | FILE 5 OF 7
+2026-12-01 19:30:51,577 | INFO | STARTING FILE: ibadan_north_east.csv
+2026-12-01 19:30:51,578 | WARNING | Skipped ibadan_north_east.csv: GeoPackage already exists
+2026-12-01 19:30:51,578 | INFO | FINISHED: ibadan_north_east.csv | Status: SKIPPED | Time: 0.001 seconds
+2026-12-01 19:30:51,580 | INFO | FILE 6 OF 7
+2026-12-01 19:30:51,581 | INFO | STARTING FILE: ibadan_south_west.csv
+2026-12-01 19:30:51,582 | WARNING | Skipped ibadan_south_west.csv: GeoPackage already exists
+2026-12-01 19:30:51,582 | INFO | FINISHED: ibadan_south_west.csv | Status: SKIPPED | Time: 0.001 seconds
+2026-12-01 19:30:51,583 | INFO | FILE 7 OF 7
+2026-12-01 19:30:51,583 | INFO | STARTING FILE: ido.csv
+2026-12-01 19:30:51,584 | WARNING | Skipped ido.csv: GeoPackage already exists
+2026-12-01 19:30:51,584 | INFO | FINISHED: ido.csv | Status: SKIPPED | Time: 0.001 seconds
+2026-12-01 19:30:51,594 | INFO | Batch summary saved: month-3\week-13\batch_summary.csv
+2026-12-01 19:30:51,601 | INFO | ============================================================
+2026-12-01 19:30:51,601 | INFO | BATCH PROCESSING COMPLETED
+2026-12-01 19:30:51,602 | INFO | Total processing time: 0.770 seconds
+2026-12-01 19:30:51,602 | INFO | ============================================================
