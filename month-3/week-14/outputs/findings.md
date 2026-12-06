@@ -1,0 +1,8 @@
+- Wards analysed: 12. Total population (2024): 385,800. Total area: 58.6 km2. Facilities counted inside wards: 41.
+- Lowest facility rate: Oke-Are with 0.0 facilities per 10,000 people (0 facilities, population 24,300).
+- Highest facility rate: Oke-Aremo with 3.57 per 10,000 people.
+- Furthest ward centre from a facility: Agbowo at 3.87 km (median across wards: 0.45 km).
+- Wards with no facility inside them: 5 (Oke-Are, Basorun, Ashi, Samonda, Agbowo).
+- Underserved wards (below-median facility rate and above-median distance): 6 (Inalende, Oke-Are, Basorun, Ashi, Samonda, Agbowo).
+- Most densely populated ward: Agbowo at 10,715 people per km2.
+- Mean ward elevation runs from 164.5 m (Samonda) to 273.9 m (Sabo). Correlation between elevation and distance to nearest facility: -0.61 (only 12 wards, so treat it as a hint).

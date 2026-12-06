@@ -1,0 +1,30 @@
+2026-12-06 18:51:05,979 | INFO | PIPELINE STARTED
+2026-12-06 18:51:05,979 | INFO | STAGE 1: load inputs
+2026-12-06 18:51:06,314 | INFO | Wards: 12 polygons, CRS EPSG:4326
+2026-12-06 18:51:06,314 | INFO | Facilities CSV: 41 rows
+2026-12-06 18:51:06,314 | INFO | Population table: 12 rows
+2026-12-06 18:51:06,315 | INFO | Raster: C:\Users\USER\Documents\geodev---lab---project\data\raw\dem.tif
+2026-12-06 18:51:06,315 | INFO | STAGE 2: clean and prepare
+2026-12-06 18:51:06,323 | INFO | CHECK PASSED: 0 facility rows dropped for missing coordinates
+2026-12-06 18:51:06,368 | INFO | CHECK PASSED: wards with no population after name join: []
+2026-12-06 18:51:06,369 | INFO | Facility types: {'Primary Health Centre': 17, 'Health Post': 8, 'Dispensary': 8, 'Hospital': 8}
+2026-12-06 18:51:06,369 | INFO | STAGE 3: analyse
+2026-12-06 18:51:06,699 | INFO | Indicators added for 12 wards
+2026-12-06 18:51:06,700 | INFO | STAGE 4: check results
+2026-12-06 18:51:06,700 | INFO | CHECK PASSED: 41 of 41 facilities counted inside a ward
+2026-12-06 18:51:06,701 | WARNING | CHECK FAILED: wards with zero facilities: ['Oke-Are', 'Basorun', 'Ashi', 'Samonda', 'Agbowo']
+2026-12-06 18:51:06,701 | INFO | CHECK PASSED: wards larger than 50 km2 (check CRS): []
+2026-12-06 18:51:06,702 | INFO | CHECK PASSED: wards denser than 50000 people per km2: []
+2026-12-06 18:51:06,703 | INFO | CHECK PASSED: wards more than 5 km from a facility: []
+2026-12-06 18:51:06,703 | INFO | CHECK PASSED: 0 wards have no elevation value
+2026-12-06 18:51:06,704 | INFO | CHECK PASSED: mean elevation outside 50-500 m: []
+2026-12-06 18:51:06,704 | INFO | Checks finished with 1 warning(s)
+2026-12-06 18:51:06,704 | INFO | STAGE 5: save outputs
+2026-12-06 18:51:06,769 | INFO | Created 12 records
+2026-12-06 18:51:06,794 | INFO | Created 41 records
+2026-12-06 18:51:07,909 | INFO | Findings written into C:\Users\USER\Documents\geodev---lab---project\month-03\README.md
+2026-12-06 18:51:07,910 | INFO | Saved month-03\week-14\outputs\ibadan_north_wards.gpkg
+2026-12-06 18:51:07,910 | INFO | Saved month-03\week-14\outputs\ward_indicators.csv
+2026-12-06 18:51:07,910 | INFO | Saved month-03\week-14\outputs\ward_access_map.png
+2026-12-06 18:51:07,910 | INFO | Saved month-03\week-14\outputs\findings.md
+2026-12-06 18:51:07,910 | INFO | PIPELINE FINISHED in 1.9 s with 1 warning(s)
