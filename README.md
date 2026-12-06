@@ -35,3 +35,13 @@ Writing functions that return values, not just print them, finally clicked for m
 ### Month 3: Geospatial python Automation
 -Week 10: Geopandas.Loaded, Checked, joined and mapped my [wards]in code.
 - Week 12: Rasters Computed
+# Week 13: Batch Processing and Automation
+
+## Overview
+This folder contains batch-processing scripts that iterate through LGA facility CSV files, convert valid records into GeoPackages, handle errors gracefully, and record execution details in a summary CSV and log file[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span).
+
+## What Broke and What the Log Said
+Deliberate Failure (health_facilities copy.csv):During the batch run of 7 files, health_facilities copy.csv failed as expected due to [insert your deliberate error, e.g., missing/corrupted coordinate columns or invalid schema], logging a FAILED status with 0 valid points while allowing the script to continue processing the remaining files[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span).
+Skipped Existing Files: Five files (akinyele.csv, ibadan_north.csv, ibadan_north_east.csv, ibadan_south_west.csv, and ido.csv) logged WARNING messages (GeoPackage already exists) and were marked as SKIPPED to avoid overwriting existing outputs[span_8](start_span)[span_8](end_span).
+Successful Run: egbeda.csv processed cleanly with a SUCCESS status, extracting 15 valid points[span_9](start_span)[span_9](end_span).
+Batch Totals: All 7 files completed in 0.770 seconds (1 succeeded, 5 skipped, 1 failed), with full execution details saved to batch_run.log and batch_summary.csv[span_10](start_span)[span_10](end_span).
