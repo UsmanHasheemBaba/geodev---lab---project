@@ -35,3 +35,8 @@ Writing functions that return values, not just print them, finally clicked for m
 ### Month 3: Geospatial python Automation
 -Week 10: Geopandas.Loaded, Checked, joined and mapped my [wards]in code.
 - Week 12: Rasters Computed
+- Week 14: Pipeline. One command builds population density, facilities per 10,000 people, nearest-facility distance and mean elevation for Ibadan North.
+
+### Month 3 reflection
+<!-- EDIT: rewrite these sentences in your own words before submitting -->
+Splitting one long script into small functions that each do one job, and then calling them in order from a pipeline, finally clicked for me this month. I am still fuzzy on coordinate reference systems, especially when to project data and how that changes areas and distances. My pipeline compares all 12 Ibadan North wards on facilities per 10,000 people, distance to the nearest facility and elevation, and the findings in month-03/README.md show which wards are least served.
